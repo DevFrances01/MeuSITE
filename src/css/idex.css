@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bungee&display=swap');
 
 /* =========================
@@ -256,7 +257,7 @@ a {
     margin-bottom: 45px;
 }
 
-.section>p {
+.section > p {
     max-width: 700px;
 
     color: #999;
@@ -537,6 +538,80 @@ a {
 }
 
 /* =========================
+   TABNEWS
+========================= */
+
+.tabnews-card {
+    width: 90%;
+    max-width: 750px;
+    margin: 50px auto;
+    padding: 30px;
+
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    background: #0d0d0d;
+    border: 1px solid #252525;
+    border-radius: 10px;
+
+    transition:
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.tabnews-card:hover {
+    border-color: #32a7dd;
+    transform: translateY(-5px);
+}
+
+.tabnews-card img {
+    display: block;
+
+    width: 180px;
+    height: 180px;
+    max-width: 100%;
+
+    object-fit: cover;
+    flex-shrink: 0;
+
+    border-radius: 8px;
+    border: 1px solid #252525;
+}
+
+.tabnews-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.tabnews-content h3 {
+    color: #f5f5f5;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.tabnews-content p {
+    color: #999;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.tabnews-content a {
+    display: inline-block;
+
+    color: #32a7dd;
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: color 0.3s ease;
+}
+
+.tabnews-content a:hover {
+    color: #fff;
+}
+
+/* =========================
    FOOTER
 ========================= */
 
@@ -705,6 +780,8 @@ footer p {
         justify-content: center;
     }
 
+    /* MENU MOBILE */
+
     .nav.active {
         display: flex;
         flex-direction: column;
@@ -741,6 +818,20 @@ footer p {
             transform: translateY(0);
         }
     }
+
+    /* TABNEWS */
+
+    .tabnews-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+        gap: 20px;
+    }
+
+    .tabnews-card img {
+        width: 150px;
+        height: 150px;
+    }
 }
 
 /* =========================
@@ -759,83 +850,5 @@ footer p {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
-    }
-}
-/* =========================
-   TABNEWS
-========================= */
-
-.tabnews-card {
-    width: 90%;
-    max-width: 750px;
-    margin: 50px auto;
-    padding: 30px;
-
-    display: flex;
-    align-items: center;
-    gap: 30px;
-
-    background: #0d0d0d;
-    border: 1px solid #252525;
-    border-radius: 10px;
-
-    transition: border-color 0.3s ease, transform 0.3s ease;
-}
-
-.tabnews-card:hover {
-    border-color: #32a7dd;
-    transform: translateY(-5px);
-}
-
-.tabnews-card img {
-    width: 230px;
-    height: 230px;
-    object-fit: cover;
-    border-radius: 8px;
-    border: 1px solid #252525;
-}
-
-.tabnews-content {
-    flex: 1;
-}
-
-.tabnews-content h3 {
-    color: #f5f5f5;
-    font-size: 22px;
-    margin-bottom: 10px;
-}
-
-.tabnews-content p {
-    color: #999;
-    font-size: 15px;
-    line-height: 1.7;
-    margin-bottom: 15px;
-}
-
-.tabnews-content a {
-    display: inline-block;
-    color: #32a7dd;
-    text-decoration: none;
-    font-weight: bold;
-    transition: color 0.3s ease;
-}
-
-.tabnews-content a:hover {
-    color: #fff;
-}
-
-/* RESPONSIVIDADE */
-
-@media (max-width: 600px) {
-    .tabnews-card {
-        flex-direction: column;
-        text-align: center;
-        padding: 25px;
-        gap: 20px;
-    }
-
-    .tabnews-card img {
-        width: 110px;
-        height: 110px;
     }
 }
