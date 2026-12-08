@@ -568,8 +568,8 @@ a {
 .tabnews-card img {
     display: block;
 
-    width: 180px;
-    height: 180px;
+    width: 280px;
+    height: 280px;
     max-width: 100%;
 
     object-fit: cover;
